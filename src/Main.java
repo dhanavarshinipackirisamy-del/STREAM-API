@@ -1,11 +1,3 @@
-
-/*
- * ==========================================================
- * Branch: develop
- * Purpose: Base Java Project Setup
- * ==========================================================
- */
-
 public class Main {
 
     public static void main(String[] args) {
